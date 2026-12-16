@@ -1,0 +1,12 @@
+:root {
+      color-scheme: light;
+      --ink: #000;
+      --paper: #F4E7E1;
+      --red: #D5451B;
+      --line: #000;
+      font-family: "Space Grotesk", sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+  }
+
+

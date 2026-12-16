@@ -26,7 +26,7 @@
  }
 
  function drawRain(timestamp = 0) {
-     if (!reducedMotion.matches && timestamp - lastDraw < 68) {
+     if (!reducedMotion.matches && timestamp - lastDraw < 96) {
          frame = requestAnimationFrame(drawRain);
          return;
      }
